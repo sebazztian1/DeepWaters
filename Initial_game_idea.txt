@@ -1,0 +1,11 @@
+Game yang dirancang merupakan game roguelike 2D bertema memancing yang mengombinasikan sistem deckbuilding dengan mekanisme progressive information reveal. Struktur permainan mengadopsi sistem peta bercabang seperti pada Slay the Spire, di mana pemain memilih jalur yang terdiri dari berbagai jenis node seperti lokasi memancing, toko, dan event. Setiap pertemuan memancing berfungsi sebagai “combat”, namun dengan pendekatan berbasis strategi alih-alih refleks.
+
+Mekanisme utama permainan terdiri dari dua fase, yaitu fase persiapan dan fase reel (penarikan). Pada fase persiapan, pemain menggunakan kartu atau power-up untuk memodifikasi kondisi seperti tension, catch power, dan stamina. Selanjutnya, pada fase reel, hasil dari strategi pemain akan diproses berdasarkan interaksi antara efek kartu, kondisi pemain, dan perilaku ikan. Setiap ikan memiliki karakteristik dan trait tertentu yang memengaruhi jalannya pertemuan.
+
+Untuk meningkatkan kedalaman strategi, diterapkan sistem progressive information reveal, di mana informasi mengenai ikan tidak langsung diketahui sepenuhnya oleh pemain. Informasi seperti jenis dan trait ikan akan terbuka secara bertahap seiring progres pertemuan. Namun, pemain tetap diberikan petunjuk awal serta opsi untuk memperoleh informasi tambahan melalui kartu atau gear, sehingga keputusan tetap berbasis strategi dan bukan sekadar keberuntungan.
+
+Selain itu, sistem kartu dirancang agar bersifat fleksibel, yaitu setiap kartu tetap memiliki fungsi dasar yang berguna dalam berbagai kondisi, namun memberikan efek tambahan apabila digunakan dalam situasi yang tepat. Hal ini bertujuan untuk menghindari kondisi kartu yang tidak berguna (dead card) serta mengurangi kompleksitas berlebih bagi pemain.
+
+Permainan juga dilengkapi dengan sistem gear yang memberikan efek pasif dan memungkinkan terbentuknya berbagai build atau gaya bermain. Sistem toko (shop) memungkinkan pemain untuk membeli kartu, gear, maupun layanan tertentu seperti penyembuhan atau penghapusan kartu, sehingga menambah elemen pengambilan keputusan dalam manajemen sumber daya.
+
+Secara keseluruhan, game ini dirancang untuk menekankan pada pengambilan keputusan berbasis informasi parsial, adaptasi strategi, serta sinergi antar sistem, sehingga menghasilkan pengalaman bermain yang menantang, variatif, dan memiliki tingkat replayability yang tinggi.
